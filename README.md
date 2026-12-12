@@ -42,11 +42,11 @@ I am focused on cloud engineering roles where I can improve reliability, automat
 
 A serverless resume and portfolio platform that demonstrates AWS architecture, infrastructure as code, CI/CD, and cloud security fundamentals.
 
-- Provisions repeatable AWS infrastructure with **Terraform**
+- Defines the serverless backend (Lambda, IAM, Function URL) in **Terraform**, checked in CI with `fmt`, `validate` and a **Checkov** security scan
 - Delivers a static site through **S3, CloudFront, Route 53, and ACM**
-- Uses **API Gateway, Python Lambda, and DynamoDB** for a visitor counter
+- Uses a **Python Lambda** behind a Function URL and **DynamoDB** (atomic updates) for a visitor counter
 - Automates deployments with **GitHub Actions**
-- Applies private S3 storage, CloudFront Origin Access Control, and least-privilege IAM concepts
+- Applies private S3 storage, CloudFront Origin Access Control, and least-privilege IAM scoped to a single table
 
 **Live environment:** [josereyes.cloud](https://josereyes.cloud/)
 
@@ -55,7 +55,7 @@ A serverless resume and portfolio platform that demonstrates AWS architecture, i
 An Ubuntu command-line project demonstrating Linux file operations, permissions, search, immutable attributes, and shell automation.
 
 - Uses `mv`, `chmod`, `grep`, `find`, `chattr`, and `lsattr`
-- Searches nested directories and generates reports with Bash
+- Searches nested directories and generates reports with a Bash script linted by **ShellCheck** in GitHub Actions
 - Documents each operation with reproducible commands and results
 
 ### [Blackjack Simulator Capstone](https://github.com/Khakipapi/BlackJack_Sim-Capstone_Project)
